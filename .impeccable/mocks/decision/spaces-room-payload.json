@@ -1,0 +1,49 @@
+{
+  "title": "How a room is shown",
+  "question": "Closer to that kitchens page. The room is the picture, and what you can order follows it. You still arrive from the list of rooms. The roll dealt The room, then its collections.",
+  "options": [
+    {
+      "id": "room-collections",
+      "kind": "assigned",
+      "label": "The room, then its collections",
+      "kicker": "THE ROLL",
+      "thesis": "The opened room leads with the install, then names the collections that belong in it, and the first one is already there to add.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#EFEFEB"],
+      "materials": ["large install", "room name", "first collection"],
+      "viewport": "Kitchen's example install takes the top. The name sits under it, then the collections that belong in a kitchen, starting with Calacatta Line and Add.",
+      "risk": "Only the first collection fits, so the rest of the room is a scroll away.",
+      "html": ".impeccable/mocks/decision/spaces-room-collections.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-room-collections.png"
+    },
+    {
+      "id": "room-fills",
+      "kind": "dealt",
+      "label": "The room fills the screen",
+      "thesis": "The opened room is the picture. The name sits under it, and the collections are the next thing you reach.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#EFEFEB"],
+      "materials": ["full install", "room name", "scroll cue"],
+      "viewport": "The example install fills the screen. Kitchen sits under it, with a line that the collections follow.",
+      "risk": "Nothing can be added from the first screen, and the picture is still a placeholder.",
+      "html": ".impeccable/mocks/decision/spaces-room-fills.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-room-fills.png"
+    },
+    {
+      "id": "room-use",
+      "kind": "dealt",
+      "label": "One place, then the rest",
+      "thesis": "The opened room shows one place the material is used, the collection in that place, and the other places under it.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#EFEFEB"],
+      "materials": ["install", "named place", "one collection"],
+      "viewport": "Kitchen opens on the counter. Calacatta Line is the collection shown there, with Add. Backsplash and floor are named under it.",
+      "risk": "The counter is an example of a place, and it can be read as a specification.",
+      "html": ".impeccable/mocks/decision/spaces-room-use.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-room-use.png"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "steer": true,
+  "buildPath": { "value": "code", "toggle": true }
+}

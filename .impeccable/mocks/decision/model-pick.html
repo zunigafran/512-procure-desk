@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:390px;height:844px;overflow:hidden;background:#fff;font:15px -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;color:#111;position:relative}
+.status{height:47px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-weight:600;font-size:16px}
+h1{font-size:34px;font-weight:700;letter-spacing:-.4px;padding:4px 16px 0}
+.search{margin:10px 16px 0;height:36px;border-radius:10px;background:#EFEFED;color:#7A7A75;display:flex;align-items:center;padding:0 10px;font-size:16px}
+.chips{display:flex;gap:8px;padding:12px 16px 12px}
+.chip{height:32px;padding:0 14px;border-radius:16px;border:1px solid #CFCFCA;display:flex;align-items:center;font-size:14px;font-weight:500}
+.chip.on{background:#111;color:#fff;border-color:#111}
+.sheet{margin:0 16px;border:2px solid #111}
+.head{display:flex;justify-content:space-between;padding:8px 10px;border-bottom:1px solid #111;font-size:11px;font-weight:700;letter-spacing:1.4px}
+.cols{display:grid;grid-template-columns:52px 44px 1fr;gap:10px;padding:6px 10px;border-bottom:1px solid #111;font-size:10px;font-weight:600;letter-spacing:1.2px;color:#6B6B66}
+.row{display:grid;grid-template-columns:52px 44px 1fr;gap:10px;align-items:center;padding:10px;border-bottom:.5px solid #BDBDB8}
+.tag{width:48px;height:26px;border:1.5px solid #111;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;letter-spacing:.5px}
+.tag.on{background:#1F4FD8;border-color:#1F4FD8;color:#fff}
+.tag.none{border-style:dashed;color:#9A9A95;font-weight:500}
+.sw{width:44px;height:44px;border:.5px solid #111}
+.name{font-size:16px;font-weight:600}
+.spec{font-size:12px;line-height:16px;color:#6B6B66;margin-top:2px}
+.block{position:absolute;left:16px;right:16px;bottom:95px;border:2px solid #111;background:#fff;display:grid;grid-template-columns:1fr 1fr 1fr}
+.block div{padding:7px 10px;border-right:1px solid #111;font-size:10px;letter-spacing:1.2px;font-weight:600;color:#6B6B66}
+.block div b{display:block;color:#111;font-size:14px;letter-spacing:0;margin-top:2px}
+.block .cta{grid-column:1/4;border-top:1px solid #111;border-right:0;background:#111;color:#fff;font-size:15px;letter-spacing:0;text-align:center;padding:12px}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:83px;background:#F8F8F7;border-top:1px solid #DADAD6;display:flex;justify-content:space-around;padding-top:8px;font-size:10px;color:#8A8A85}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tabs i{width:24px;height:24px;border-radius:6px;background:#C9C9C4}
+.tabs .on{color:#111}.tabs .on i{background:#111}
+</style></head><body>
+<div class="status"><span>9:41</span><span>●●● ▮</span></div>
+<h1>Products</h1>
+<div class="search">Search collections, houses, formats</div>
+<div class="chips"><span class="chip on">All</span><span class="chip">Tile</span><span class="chip">Mosaic</span><span class="chip">Stone</span></div>
+<div class="sheet">
+  <div class="head"><span>FINISH SCHEDULE</span><span>9 COLLECTIONS</span></div>
+  <div class="cols"><span>TAG</span><span>FINISH</span><span>COLLECTION · HOUSE · FORMAT</span></div>
+  <div class="row"><span class="tag on">WT-1</span><span class="sw" style="background:repeating-conic-gradient(#F2F2EF 0 60deg,#DADAD5 0 120deg);background-size:12px 10px"></span><div><p class="name">Calacatta Line</p><p class="spec">SOHO Studio · 2×2, 3×6, hex · Polished</p></div></div>
+  <div class="row"><span class="tag none">add</span><span class="sw" style="background:#4F7480"></span><div><p class="name">Kiln Zellige</p><p class="spec">SOHO Studio · 4×4, 2×6 · Glossy</p></div></div>
+  <div class="row"><span class="tag on">FL-1</span><span class="sw" style="background:#B3B3AE"></span><div><p class="name">Linen Porcelain</p><p class="spec">Daltile · 12×24, 24×24 · Matte</p></div></div>
+  <div class="row"><span class="tag none">add</span><span class="sw" style="background:#8B6A4E"></span><div><p class="name">Harbor Oak</p><p class="spec">Mohawk · 7″ plank · Matte</p></div></div>
+  <div class="row"><span class="tag on">WT-2</span><span class="sw" style="background:#A49784"></span><div><p class="name">Travertine Edit</p><p class="spec">SOHO Studio · 18×18, 3×12 · Honed</p></div></div>
+</div>
+<div class="block">
+  <div>JOB<b>Elm St. duplex</b></div><div>SHEET<b>A-601</b></div><div style="border-right:0">ITEMS<b>3</b></div>
+  <div class="cta">Request quote</div>
+</div>
+<div class="tabs"><div><i></i>Home</div><div class="on"><i></i>Products</div><div><i></i>Spaces</div><div><i></i>Orders</div></div>
+</body></html>

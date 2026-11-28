@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; background: #F5F5F3; color: #111; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .intro { padding: 24px 20px 0; display: flex; justify-content: space-between; align-items: flex-end; }
+  .kick { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #51514F; }
+  h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.6px; margin-top: 6px; }
+  .srch { width: 44px; height: 44px; border-radius: 22px; border: 1px solid #CFCFCA; background: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  .chips { display: flex; gap: 8px; padding: 18px 20px 6px; white-space: nowrap; }
+  .chip { height: 36px; padding: 0 15px; border-radius: 18px; border: 1px solid #CFCFCA; background: #fff; font-size: 14px; display: flex; align-items: center; }
+  .chip.on { background: #111; color: #fff; border-color: #111; }
+  .list { margin: 10px 20px 0; border-top: 1px solid #111; }
+  .row { display: flex; align-items: center; height: 96px; border-bottom: 1px solid #DADAD6; gap: 14px; }
+  .no { width: 46px; font-size: 30px; font-weight: 300; letter-spacing: -1px; font-variant-numeric: tabular-nums; color: #111; }
+  .row.on .no { color: #B8962A; }
+  .sw { width: 64px; height: 64px; border-radius: 6px; flex-shrink: 0; }
+  .txt { flex: 1; }
+  .spec { font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #51514F; }
+  .name { font-size: 18px; font-weight: 600; margin-top: 3px; }
+  .sizes { font-size: 13px; color: #5E5E5A; margin-top: 3px; }
+  .marble { background: linear-gradient(115deg, #EEECE7 0%, #F4F2EE 38%, #BDB8AE 40%, #F1EFEA 43%, #E9E6E0 70%, #C9C4BA 72%, #EFEDE8 75%); }
+  .zellige { background: repeating-linear-gradient(90deg, #4E6B5C 0 15px, #5A7868 15px 16px, #47604F 16px 31px, #53705F 31px 32px); }
+  .porc { background: linear-gradient(180deg, #D8D4CC, #CBC6BC); }
+  .oak { background: repeating-linear-gradient(0deg, #B88A5A 0 10px, #A97B4C 10px 11px, #C29464 11px 21px); }
+  .slate { background: linear-gradient(160deg, #6E6E6A, #5C5C58); }
+  .loop { background: repeating-linear-gradient(45deg, #A89F92 0 3px, #B3AA9D 3px 6px); }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="intro">
+    <div><div class="kick">24 collections · 3 houses</div><h1>Collections</h1></div>
+    <div class="srch">⌕</div>
+  </div>
+  <div class="chips">
+    <div class="chip on">All</div><div class="chip">Tile</div><div class="chip">Mosaic</div><div class="chip">Stone</div><div class="chip">Hardwood</div>
+  </div>
+  <div class="list">
+    <div class="row on"><div class="no">01</div><div class="sw marble"></div><div class="txt"><div class="spec">SOHO Studio · Marble</div><div class="name">Calacatta Line</div><div class="sizes">2×2 · 3×6 · Hex</div></div></div>
+    <div class="row"><div class="no">02</div><div class="sw zellige"></div><div class="txt"><div class="spec">SOHO Studio · Ceramic</div><div class="name">Kiln Zellige</div><div class="sizes">4×4 · 2×6 · 9 colors</div></div></div>
+    <div class="row"><div class="no">03</div><div class="sw porc"></div><div class="txt"><div class="spec">Daltile · Porcelain</div><div class="name">Linen Porcelain</div><div class="sizes">12×24 · 24×24</div></div></div>
+    <div class="row"><div class="no">04</div><div class="sw oak"></div><div class="txt"><div class="spec">Mohawk · Hardwood</div><div class="name">Harbor Oak</div><div class="sizes">7″ plank · 4 stains</div></div></div>
+    <div class="row"><div class="no">05</div><div class="sw slate"></div><div class="txt"><div class="spec">Daltile · Porcelain</div><div class="name">Slate Field</div><div class="sizes">12×24 · 3 colors</div></div></div>
+    <div class="row"><div class="no">06</div><div class="sw loop"></div><div class="txt"><div class="spec">Mohawk · Carpet</div><div class="name">Greige Loop</div><div class="sizes">12′ roll · 6 colors</div></div></div>
+  </div>
+</body>
+</html>

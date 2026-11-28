@@ -1,0 +1,52 @@
+{
+  "title": "Products page: a bolder hand",
+  "question": "Bolder layouts: materials at full scale and larger type, still light and quick to scan. If none of these works, use the steer box to say what was missing from the first two hands (more imagery, more color, denser, more editorial...).",
+  "options": [
+    {
+      "id": "r2-bands",
+      "kind": "assigned",
+      "label": "Material Bands",
+      "kicker": "THE ROLL",
+      "lineage": "A showroom wall of full-height material panels",
+      "thesis": "Each collection is an edge-to-edge band of its own material, with the name set large across it, so scrolling the page feels like walking past a showroom wall.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["edge-to-edge material photography", "34px names", "tracked spec lines"],
+      "viewport": "Black 512 header, a large 'Collections' title with material chips, then about four stacked full-width bands, each a different material with its name and spec set over it.",
+      "risk": "Each band needs real, sharp material photography; flat placeholder color loses the effect.",
+      "html": ".impeccable/mocks/decision/r2-bands.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r2-bands.png"
+    },
+    {
+      "id": "r2-shelves",
+      "kind": "dealt",
+      "label": "Showroom Shelves",
+      "lineage": "Display shelves, one per material, with a 'new this season' shelf on top",
+      "thesis": "Large horizontal shelves you swipe: New Arrivals first, then one shelf per material, with brand tiles at the end.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["240px collection tiles", "28px shelf headings"],
+      "viewport": "Black 512 header, a 'New arrivals' shelf of large tiles that swipe sideways, and the next shelf (Tile) starting below it.",
+      "risk": "Horizontal shelves hide most items off-screen, which suits browsing more than comparing.",
+      "html": ".impeccable/mocks/decision/r2-shelves.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r2-shelves.png"
+    },
+    {
+      "id": "r2-bento",
+      "kind": "dealt",
+      "label": "This Season Grid",
+      "lineage": "A showroom feature wall with mixed-size displays",
+      "thesis": "A mixed-size grid of this season's collections opens the page (one large, two small, one wide), followed by a grid of materials and the three brands.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["asymmetric tile grid", "spec labels on each tile"],
+      "viewport": "Black 512 header, a 'This season' title, a 2×2 feature collection beside two small ones, then a wide tile below them.",
+      "risk": "The mixed sizes look editorial, but can become gallery-like if the curated section grows past one screen.",
+      "html": ".impeccable/mocks/decision/r2-bento.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r2-bento.png"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": true },
+  "steer": true
+}

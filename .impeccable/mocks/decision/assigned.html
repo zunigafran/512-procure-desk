@@ -1,0 +1,89 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:390px;height:844px;overflow:hidden;background:#F4F5F2;font:15px -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;color:#151515;position:relative}
+.status{height:47px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-weight:600;font-size:16px}
+.top{padding:4px 16px 0;display:flex;justify-content:space-between;align-items:flex-end}
+h1{font-size:34px;font-weight:700;letter-spacing:-.4px}
+.job{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:16px;background:#fff;border:1px solid #DCDCD6;font-size:13px;font-weight:600}
+.pin{width:10px;height:10px;border-radius:50%;background:#D63A2F;box-shadow:inset -2px -2px 0 rgba(0,0,0,.18)}
+.search{margin:10px 16px 0;height:36px;border-radius:10px;background:#E6E7E3;color:#7A7A75;display:flex;align-items:center;padding:0 10px;font-size:16px}
+.chips{display:flex;gap:8px;padding:12px 16px 10px;overflow:hidden}
+.chip{height:32px;padding:0 14px;border-radius:16px;border:1px solid #CFCFCA;display:flex;align-items:center;font-size:14px;font-weight:500;white-space:nowrap;background:#fff}
+.chip.on{background:#151515;color:#fff;border-color:#151515}
+.grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #DCDCD6;margin:0 16px}
+.card{border-bottom:1px solid #DCDCD6;padding:10px 0 12px;position:relative}
+.card:nth-child(odd){border-right:1px solid #DCDCD6;padding-right:10px}
+.card:nth-child(even){padding-left:10px}
+.sw{height:150px;border-radius:2px;position:relative;overflow:hidden}
+.room{position:absolute;right:6px;bottom:6px;width:46px;height:56px;border:2px solid #fff;border-radius:2px}
+.pinbtn{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center}
+.pinbtn .pin{width:12px;height:12px}
+.pinbtn.off .pin{background:#fff;border:1.5px solid #151515;box-shadow:none}
+.tape{display:inline-block;margin-top:8px;background:#151515;color:#fff;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:1.6px;text-transform:uppercase;padding:5px 7px 4px;border-radius:2px}
+.meta{margin-top:6px;font-size:12px;line-height:16px;color:#55554F}
+.scale{display:flex;align-items:flex-end;gap:4px;margin-top:6px;height:22px}
+.scale i{display:block;border:1px solid #151515;background:#fff}
+.tray{position:absolute;left:0;right:0;bottom:83px;height:64px;background:#fff;border-top:1px solid #DCDCD6;display:flex;align-items:center;gap:10px;padding:0 16px}
+.tray .label{font-size:12px;line-height:15px;color:#55554F}
+.tray .label b{display:block;color:#151515;font-size:14px}
+.stack{display:flex;margin-left:auto}
+.stack i{width:34px;height:34px;border:2px solid #fff;border-radius:3px;margin-left:-8px;position:relative}
+.stack i::after{content:"";position:absolute;top:-4px;left:12px;width:8px;height:8px;border-radius:50%;background:#D63A2F}
+.cta{height:40px;padding:0 14px;border-radius:10px;background:#151515;color:#fff;font-weight:600;font-size:14px;display:flex;align-items:center}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:83px;background:rgba(248,248,246,.96);border-top:1px solid #DCDCD6;display:flex;justify-content:space-around;padding-top:8px;font-size:10px;font-weight:500;color:#8A8A85}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tabs i{width:24px;height:24px;border-radius:6px;background:#C9C9C4}
+.tabs .on{color:#151515}.tabs .on i{background:#151515}
+</style></head><body>
+<div class="status"><span>9:41</span><span>●●● ▮</span></div>
+<div class="top"><h1>Products</h1><div class="job"><span class="pin"></span>Elm St. duplex</div></div>
+<div class="search">Search collections, houses, formats</div>
+<div class="chips"><span class="chip on">All</span><span class="chip">Tile</span><span class="chip">Mosaic</span><span class="chip">Stone</span><span class="chip">Hardwood</span></div>
+<div class="grid">
+  <div class="card">
+    <div class="sw" style="background:repeating-conic-gradient(from 30deg,#F2F2EF 0 60deg,#E2E2DE 0 120deg);background-size:26px 22px">
+      <span class="room" style="background:linear-gradient(#EDEDEA 55%,#B9A08A 0)"></span>
+      <span class="pinbtn"><span class="pin"></span></span>
+    </div>
+    <span class="tape">Calacatta Line</span>
+    <p class="meta">SOHO Studio · Mosaic · Polished · Wall</p>
+    <div class="scale"><i style="width:8px;height:8px"></i><i style="width:12px;height:22px"></i></div>
+  </div>
+  <div class="card">
+    <div class="sw" style="background:repeating-linear-gradient(90deg,#4F7480 0 30px,#5E8792 30px 31px),#4F7480">
+      <span class="room" style="background:linear-gradient(#C9C3BA 55%,#6B5244 0)"></span>
+      <span class="pinbtn off"><span class="pin"></span></span>
+    </div>
+    <span class="tape">Kiln Zellige</span>
+    <p class="meta">SOHO Studio · Glazed ceramic · Glossy · Wall</p>
+    <div class="scale"><i style="width:12px;height:12px"></i><i style="width:6px;height:18px"></i></div>
+  </div>
+  <div class="card">
+    <div class="sw" style="background:linear-gradient(135deg,#BDBDB8,#A9A9A3)">
+      <span class="room" style="background:linear-gradient(#7E928C 55%,#9C9C97 0)"></span>
+      <span class="pinbtn"><span class="pin"></span></span>
+    </div>
+    <span class="tape">Linen Porcelain</span>
+    <p class="meta">Daltile · Porcelain · Matte · Wall &amp; Floor</p>
+    <div class="scale"><i style="width:11px;height:22px"></i><i style="width:22px;height:22px"></i></div>
+  </div>
+  <div class="card">
+    <div class="sw" style="background:repeating-linear-gradient(0deg,#8B6A4E 0 22px,#7A5B42 22px 23px)">
+      <span class="room" style="background:linear-gradient(#E4DDD2 55%,#A57E5B 0)"></span>
+      <span class="pinbtn off"><span class="pin"></span></span>
+    </div>
+    <span class="tape">Harbor Oak</span>
+    <p class="meta">Mohawk · Engineered oak · Matte · Floor</p>
+    <div class="scale"><i style="width:4px;height:22px"></i></div>
+  </div>
+</div>
+<div class="tray">
+  <div class="label"><b>Elm St. duplex</b>3 samples pinned</div>
+  <div class="stack"><i style="background:#E7E7E3"></i><i style="background:#B3B3AE"></i><i style="background:#C7B49B"></i></div>
+  <span class="cta">Request quote</span>
+</div>
+<div class="tabs"><div><i></i>Home</div><div class="on"><i></i>Products</div><div><i></i>Spaces</div><div><i></i>Orders</div></div>
+</body></html>

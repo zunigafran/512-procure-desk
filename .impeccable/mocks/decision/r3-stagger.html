@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; background: #F4F3EF; color: #111; }
+  .serif { font-family: "Gilda Display", Georgia, serif; font-weight: 400; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .intro { padding: 20px 20px 0; display: flex; justify-content: space-between; align-items: baseline; }
+  h1 { font-size: 46px; line-height: 1; letter-spacing: -1px; }
+  .intro span { font-size: 13px; color: #51514F; }
+  .chips { display: flex; gap: 8px; padding: 16px 20px 18px; white-space: nowrap; }
+  .chip { height: 36px; padding: 0 15px; border-radius: 18px; border: 1px solid #CFCFCA; background: #fff; font-size: 14px; display: flex; align-items: center; }
+  .chip.on { background: #111; color: #fff; border-color: #111; }
+  .cols { display: flex; gap: 12px; padding: 0 20px; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 16px; }
+  .col.r { margin-top: 64px; }
+  .plate { border-radius: 4px; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px; color: #fff; overflow: hidden; }
+  .plate::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); }
+  .plate > * { position: relative; z-index: 1; }
+  .plate .name { font-size: 27px; line-height: 1.02; }
+  .t { height: 236px; } .s { height: 178px; }
+  .spec { font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #51514F; margin-top: 8px; }
+  .kitchen { background: linear-gradient(180deg, #E9E6E0 0 46%, #CFCAC0 46% 50%, #EFEDE8 50% 62%, #2B2B29 62%); }
+  .bath { background: linear-gradient(90deg, #4E6B5C 0 58%, #E7E3DB 58%); }
+  .floor { background: linear-gradient(180deg, #EDEAE4 0 55%, #B88A5A 55%); }
+  .porc { background: linear-gradient(180deg, #E6E3DD 0 40%, #B9B3A8 40%); }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="intro"><h1 class="serif">Collections</h1><span>24</span></div>
+  <div class="chips"><div class="chip on">All</div><div class="chip">Tile</div><div class="chip">Mosaic</div><div class="chip">Stone</div><div class="chip">Hardwood</div></div>
+  <div class="cols">
+    <div class="col">
+      <div><div class="plate t kitchen"><div class="name serif">Calacatta Line</div></div><div class="spec">SOHO Studio · Marble</div></div>
+      <div><div class="plate s floor"><div class="name serif">Harbor Oak</div></div><div class="spec">Mohawk · Hardwood</div></div>
+    </div>
+    <div class="col r">
+      <div><div class="plate s bath"><div class="name serif">Kiln Zellige</div></div><div class="spec">SOHO Studio · Ceramic</div></div>
+      <div><div class="plate t porc"><div class="name serif">Linen Porcelain</div></div><div class="spec">Daltile · Porcelain</div></div>
+    </div>
+  </div>
+</body>
+</html>

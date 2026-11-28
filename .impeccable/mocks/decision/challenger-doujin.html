@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:390px;height:844px;overflow:hidden;background:#E6E2D8;font:14px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#111;position:relative}
+.status{height:47px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-weight:600;font-size:16px}
+h1{font:600 38px/1 Oswald,sans-serif;text-transform:uppercase;padding:6px 16px 0;letter-spacing:.5px}
+.search{margin:10px 16px 0;height:36px;border:1.5px solid #111;background:#EFECE4;display:flex;align-items:center;padding:0 10px;color:#6B6862;font-size:15px}
+.houses{display:grid;grid-template-columns:repeat(3,1fr);margin:12px 16px 0;border:1.5px solid #111}
+.houses div{padding:6px 8px;border-right:1.5px solid #111;font-size:11px;font-weight:600;letter-spacing:1px}
+.houses div:last-child{border-right:0}
+.houses b{display:inline-block;background:#C8322D;color:#fff;width:20px;text-align:center;margin-right:6px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);margin:12px 16px 0;border-left:1px solid #111;border-top:1px solid #111}
+.cell{border-right:1px solid #111;border-bottom:1px solid #111;padding:6px;position:relative}
+.sw{height:84px}
+.code{font:600 14px/1 Oswald,sans-serif;margin-top:6px;letter-spacing:.5px}
+.nm{font-size:10px;line-height:13px;color:#4A4842;margin-top:2px}
+.circ{position:absolute;inset:3px;border:2.5px solid #C8322D;border-radius:48% 52% 46% 54%}
+.bar{position:absolute;left:0;right:0;bottom:83px;height:58px;background:#111;color:#E6E2D8;display:flex;align-items:center;justify-content:space-between;padding:0 16px}
+.bar b{font:600 18px Oswald,sans-serif;letter-spacing:.5px}
+.bar span{background:#C8322D;color:#fff;padding:9px 12px;font-weight:600;font-size:14px}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:83px;background:#E6E2D8;border-top:1.5px solid #111;display:flex;justify-content:space-around;padding-top:8px;font-size:10px;font-weight:600}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tabs i{width:24px;height:24px;border:1.5px solid #111}
+.tabs .on i{background:#111}
+</style></head><body>
+<div class="status"><span>9:41</span><span>●●● ▮</span></div>
+<h1>Products</h1>
+<div class="search">Search by name or code (S-04)</div>
+<div class="houses"><div><b>S</b>SOHO</div><div><b>D</b>DALTILE</div><div><b>M</b>MOHAWK</div></div>
+<div class="grid">
+  <div class="cell"><div class="sw" style="background:repeating-conic-gradient(#F2F2EF 0 60deg,#D6D3CB 0 120deg);background-size:14px 12px"></div><p class="code">S-01</p><p class="nm">Calacatta Line</p><span class="circ"></span></div>
+  <div class="cell"><div class="sw" style="background:#4F7480"></div><p class="code">S-02</p><p class="nm">Kiln Zellige</p></div>
+  <div class="cell"><div class="sw" style="background:#A49784"></div><p class="code">S-03</p><p class="nm">Travertine Edit</p><span class="circ"></span></div>
+  <div class="cell"><div class="sw" style="background:#B3B3AE"></div><p class="code">D-01</p><p class="nm">Linen Porcelain</p></div>
+  <div class="cell"><div class="sw" style="background:#8A8C8C"></div><p class="code">D-02</p><p class="nm">Slate Field</p></div>
+  <div class="cell"><div class="sw" style="background:repeating-linear-gradient(0deg,#F4F4F1 0 10px,#BDBDB8 10px 11px)"></div><p class="code">D-03</p><p class="nm">Gloss Subway</p></div>
+  <div class="cell"><div class="sw" style="background:#8B6A4E"></div><p class="code">M-01</p><p class="nm">Harbor Oak</p><span class="circ"></span></div>
+  <div class="cell"><div class="sw" style="background:#B07A45"></div><p class="code">M-02</p><p class="nm">Cedar Plank</p></div>
+  <div class="cell"><div class="sw" style="background:#CFCAC0"></div><p class="code">M-03</p><p class="nm">Greige Loop</p></div>
+</div>
+<div class="bar"><b>3 CIRCLED</b><span>Request quote</span></div>
+<div class="tabs"><div><i></i>Home</div><div class="on"><i></i>Products</div><div><i></i>Spaces</div><div><i></i>Orders</div></div>
+</body></html>

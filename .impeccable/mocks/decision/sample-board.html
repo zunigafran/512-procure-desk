@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#FBFAF7;color:#1E1E1C;font:14px/1.4 "Work Sans",system-ui,sans-serif}
+.top{height:60px;border-bottom:1px solid #E3DED4;display:flex;align-items:center;gap:32px;padding:0 32px}
+.mark{font:600 22px/1 "Work Sans";letter-spacing:5px}
+.search{flex:1;max-width:520px;height:38px;border:1px solid #D8D2C6;border-radius:4px;display:flex;align-items:center;padding:0 14px;color:#8A857C}
+.tabs{display:flex;gap:24px}.tabs b{color:#2448C8}
+.quote{margin-left:auto;height:38px;padding:0 16px;border-radius:4px;background:#2448C8;color:#fff;font-weight:600;display:flex;align-items:center}
+.wrap{display:grid;grid-template-columns:240px 1fr;height:840px}
+.rail{padding:24px;border-right:1px solid #E3DED4;display:flex;flex-direction:column;gap:20px}
+.rail h4{font:700 12px/1 "Courier Prime";letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+.c{display:flex;flex-wrap:wrap;gap:6px}.c span{border:1px solid #D8D2C6;border-radius:4px;padding:5px 10px}.c span.on{background:#2448C8;border-color:#2448C8;color:#fff}
+.main{padding:24px 32px;display:flex;flex-direction:column;gap:20px}
+.board{background:#CFC8BB;border-radius:4px;padding:24px 28px;height:400px;display:flex;flex-direction:column;gap:16px}
+.bh{display:flex;align-items:baseline;gap:14px}.bh h1{font:600 26px/1 "Work Sans"}.bh p{color:#5B564D}
+.bh .act{margin-left:auto;font-weight:600;text-decoration:underline}
+.mounts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;flex:1}
+.mount{background:#FBFAF7;padding:12px;border-radius:3px;display:flex;flex-direction:column;gap:10px}
+.mount .img{height:160px;background-size:cover;background-position:center}
+.label{font:400 13px/1.5 "Courier Prime"}.label b{font-weight:700;font-size:14px;display:block}
+.empty{border:1.5px dashed #9F978A;border-radius:3px;display:flex;align-items:center;justify-content:center;color:#5B564D}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.card .img{height:150px;background-size:cover;border-radius:3px}
+.card b{display:block;margin-top:8px;font-weight:600}.card span{color:#6E685E;font-size:13px}
+.pin{margin-top:6px;font-weight:600;color:#2448C8}
+.ex{position:absolute;right:32px;top:76px;font:700 11px/1 "Courier Prime";letter-spacing:1px;color:#6E685E}
+</style></head><body>
+<div class="top"><div class="mark">512</div><div class="search">Search collections</div><div class="tabs"><b>Catalog</b><span>Spaces</span><span>Quotes</span></div><div class="quote">Quote list · 3</div></div>
+<div class="ex">EXAMPLE CATALOG</div>
+<div class="wrap">
+<aside class="rail">
+<div><h4>Material</h4><div class="c"><span>All</span><span class="on">Tile</span><span>Mosaic</span><span>Stone</span><span>Hardwood</span><span>Vinyl</span></div></div>
+<div><h4>Use</h4><div class="c"><span>Wall</span><span class="on">Floor</span></div></div>
+<div><h4>House</h4><div class="c"><span>SOHO Studio</span><span>Daltile</span><span>Mohawk</span></div></div>
+<div><h4>Finish</h4><div class="c"><span>Matte</span><span>Honed</span><span>Polished</span><span>Glossy</span></div></div>
+</aside>
+<main class="main">
+<div class="board">
+<div class="bh"><h1>Board: Elm Street duplex, baths</h1><p>3 mounted · example project</p><span class="act">Request a quote for this board</span></div>
+<div class="mounts">
+<div class="mount"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=500&q=70)"></div><div class="label"><b>Slate Field</b>Daltile · Porcelain<br>12×24 · 24×48<br>Matte · Wall & floor</div></div>
+<div class="mount"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=500&q=70)"></div><div class="label"><b>Linen Porcelain</b>Daltile · Porcelain<br>12×24 · 24×24<br>Matte · Wall & floor</div></div>
+<div class="mount"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1763485956343-61b0163a3e7e?auto=format&fit=crop&w=500&q=70)"></div><div class="label"><b>Travertine Edit</b>SOHO Studio · Stone<br>18×18 · 3×12<br>Honed · Wall & floor</div></div>
+<div class="empty">Mount a fourth</div>
+</div></div>
+<div class="grid">
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=400&q=60)"></div><b>Gloss Subway</b><span>Daltile · 3×6 · 4×12</span><div class="pin">Mount on board</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=400&q=60)"></div><b>Calacatta Line</b><span>SOHO Studio · 2×2 · Hex</span><div class="pin">Mount on board</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=400&q=60)"></div><b>Kiln Zellige</b><span>SOHO Studio · 4×4 · 2×6</span><div class="pin">Mount on board</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=400&q=60)"></div><b>Harbor Oak</b><span>Mohawk · 7″ plank</span><div class="pin">Mount on board</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=400&q=60)"></div><b>Cedar Plank</b><span>Mohawk · 9×60</span><div class="pin">Mount on board</div></div>
+</div>
+</main></div>
+</body></html>

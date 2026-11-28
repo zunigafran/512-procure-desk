@@ -1,0 +1,6 @@
+{
+ "prompt": "Desktop web app screen for 512 Procure Desk: compare rack drawn to true scale (Slate Field 24x48 tall, Linen Porcelain 24x24, Travertine Edit 18x18), aligned lot tags DT-SLF-12 / DT-LIN-24 / SS-TRV-18 with House, Size, Finish, Use cells, differing values underlined orange, Slate Field tag reversed graphite; slate-steel top bar, filter rail, dense collection table with Add to rack. Pale concrete ground, chalk tags, graphite ink, yard-marker orange for selection and actions; condensed industrial grotesk labels. (Second render; first had uniform slab heights and wrong House values.)",
+ "tool": "cursor GenerateImage",
+ "aspect": "16:9",
+ "approved": false
+}

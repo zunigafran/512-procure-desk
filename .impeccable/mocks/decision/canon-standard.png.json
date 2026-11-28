@@ -1,0 +1,6 @@
+{
+ "prompt": "Desktop web app screen for 512 Procure Desk, category standard: white ground, checkbox filter sidebar, three-column collection card grid with Compare checkboxes, sticky compare drawer, navy action color.",
+ "tool": "cursor GenerateImage",
+ "aspect": "16:9",
+ "approved": false
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Display", system-ui, sans-serif; background: #F5F5F3; color: #111; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .intro { padding: 20px 20px 14px; display: flex; justify-content: space-between; align-items: flex-end; }
+  h1 { font-size: 40px; font-weight: 700; letter-spacing: -1.2px; line-height: 1; }
+  .count { font-size: 14px; color: #51514F; }
+  .chips { display: flex; gap: 8px; padding: 0 20px 16px; white-space: nowrap; }
+  .chip { height: 36px; padding: 0 15px; border-radius: 18px; border: 1px solid #CFCFCA; background: #fff; font-size: 14px; display: flex; align-items: center; }
+  .chip.on { background: #111; color: #fff; border-color: #111; }
+  .band { height: 156px; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 20px 16px; }
+  .band .spec { font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 600; }
+  .band .name { font-size: 34px; font-weight: 700; letter-spacing: -0.8px; line-height: 1.05; margin-top: 4px; }
+  .band .sz { position: absolute; right: 20px; bottom: 18px; font-size: 13px; font-weight: 500; }
+  .light { color: #111; } .light .spec { color: #3E3E3B; }
+  .dark { color: #fff; } .dark .spec { color: rgba(255,255,255,.85); }
+  .marble { background: linear-gradient(115deg, #EEECE7 0%, #F4F2EE 30%, #B5AFA4 31.5%, #F1EFEA 34%, #E9E6E0 62%, #C2BCB1 63.5%, #EFEDE8 66%, #F3F1EC 100%); }
+  .zellige { background: repeating-linear-gradient(90deg, #4E6B5C 0 38px, #5E7C6C 38px 40px, #44604F 40px 78px, #587666 78px 80px), #4E6B5C; background-blend-mode: normal; }
+  .oak { background: repeating-linear-gradient(0deg, #B88A5A 0 26px, #A47648 26px 27px, #C49666 27px 53px, #A07244 53px 54px); }
+  .slate { background: linear-gradient(160deg, #6A6A66, #545450); }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="intro"><h1>Collections</h1><div class="count">24 from 3 houses</div></div>
+  <div class="chips"><div class="chip on">All</div><div class="chip">Tile</div><div class="chip">Mosaic</div><div class="chip">Stone</div><div class="chip">Hardwood</div></div>
+  <div class="band marble light"><div class="spec">SOHO Studio · Marble mosaic</div><div class="name">Calacatta Line</div><div class="sz">2×2 · 3×6 · Hex</div></div>
+  <div class="band zellige dark"><div class="spec">SOHO Studio · Ceramic</div><div class="name">Kiln Zellige</div><div class="sz">4×4 · 2×6</div></div>
+  <div class="band oak dark"><div class="spec">Mohawk · Hardwood</div><div class="name">Harbor Oak</div><div class="sz">7″ plank</div></div>
+  <div class="band slate dark"><div class="spec">Daltile · Porcelain</div><div class="name">Slate Field</div><div class="sz">12×24</div></div>
+</body>
+</html>

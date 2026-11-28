@@ -1,0 +1,71 @@
+{
+  "title": "How Spaces is arranged",
+  "question": "A bolder hand. The quote first stays, as you asked. The roll dealt On the install.",
+  "options": [
+    {
+      "id": "on-the-install",
+      "kind": "assigned",
+      "label": "On the install",
+      "kicker": "THE ROLL",
+      "thesis": "The example install is the room. Each material is a name on it, and the quantity is set there.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#EFEFEB"],
+      "materials": [
+        "placeholder install",
+        "named callouts",
+        "bronze on the one just set"
+      ],
+      "viewport": "Kitchen fills the screen with an example install. Calacatta Line is set at 4 boxes on the image. Kiln Zellige and Linen Porcelain are still names. The draft, with no Zoho number, is one line under the image.",
+      "risk": "The installs are placeholders, so the room is led by a picture that is not the real material yet.",
+      "html": ".impeccable/mocks/decision/spaces-install.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-install.png"
+    },
+    {
+      "id": "one-swipe",
+      "kind": "dealt",
+      "label": "One room at a swipe",
+      "thesis": "One room fills the screen. Swipe to the next. A tally of every room's group stays put.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#DCDCD6"],
+      "materials": ["display room name", "mono tally", "bronze count"],
+      "viewport": "Kitchen, 1 of 3. Two materials with quantities. A fixed tally reads Kitchen 2, Bath 0, Floor 0. The next room is Bath, one swipe away.",
+      "risk": "A buyer who wants the whole project at once only ever sees one room.",
+      "html": ".impeccable/mocks/decision/spaces-swipe.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-swipe.png"
+    },
+    {
+      "id": "open-in-place",
+      "kind": "dealt",
+      "label": "Rooms open in place",
+      "thesis": "The room list is the quote. Open a room and its lines are the group.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#DCDCD6"],
+      "materials": ["display room names", "hairline groups", "mono quantities"],
+      "viewport": "Kitchen is open under its own name, two lines already quantified. Bath and Floor are closed names with empty counts. The page is a new draft, Zoho number later.",
+      "risk": "With several rooms open, the screen becomes a long document and the install has nowhere to sit.",
+      "html": ".impeccable/mocks/decision/spaces-open.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-open.png"
+    },
+    {
+      "id": "quote-first",
+      "kind": "grounded",
+      "label": "The quote first",
+      "kicker": "KEPT",
+      "thesis": "The draft is the page. The room is how its group gets filled.",
+      "palette": ["#FAFAF8", "#0F0F0F", "#8A6A3B", "#5E5E59", "#DCDCD6"],
+      "materials": [
+        "hairline group header",
+        "mono quantities",
+        "ink outline action"
+      ],
+      "viewport": "A new draft, no Zoho number yet. Kitchen is a group with two lines already quantified. Add from Kitchen sits under the group. Bath and Floor are the other groups, still empty.",
+      "risk": "Someone who opened Spaces to look at kitchens lands in a document first.",
+      "html": ".impeccable/mocks/decision/spaces-quote.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/spaces-quote.png"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "steer": true,
+  "buildPath": { "value": "code", "toggle": true }
+}

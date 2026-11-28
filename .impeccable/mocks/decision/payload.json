@@ -1,0 +1,52 @@
+{
+  "title": "Products page: choose the layout",
+  "question": "Three layouts for the products page, all within the 512 look (black header, wide-spaced wordmark, gold for selection, light content area). Lock one, steer it, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Quote List Catalog",
+      "kicker": "THE ROLL",
+      "lineage": "A trade buyer's spec sheet with a running quote list",
+      "thesis": "Browse collections in a two-column grid and add them to a quote list that stays visible at the bottom.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["material swatches", "spec lines in tracked caps"],
+      "viewport": "Black 512 header, search, pinned material chips, a two-column collection grid, and a black quote tray showing the swatches you've added.",
+      "risk": "A two-column grid is the most familiar layout of the three; its character depends on the swatches and the quote tray.",
+      "html": ".impeccable/mocks/decision/assigned.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "dealt-fan",
+      "kind": "dealt",
+      "label": "Sample Fan Deck",
+      "lineage": "A showroom fan deck of material strips",
+      "thesis": "Each collection is a full-width strip led by its own material, stacked like a fan deck you can scan in one pass.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["full-width swatch strips", "hairline rules"],
+      "viewport": "Black 512 header, a row of material chips, then stacked collection strips: swatch on the left, name, brand, and spec on the right.",
+      "risk": "Strips show less of each material than tiles do, so swatch quality carries the page.",
+      "html": ".impeccable/mocks/decision/dealt-fan.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/dealt-fan.png"
+    },
+    {
+      "id": "dealt-rail",
+      "kind": "dealt",
+      "label": "Material Rail",
+      "lineage": "A showroom chip column beside the display wall",
+      "thesis": "A narrow rail of material chips on the left filters the collections on the right, so switching materials takes one tap.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["vertical chip rail", "brand pills"],
+      "viewport": "Black 512 header; a left rail of eight material chips with gold on the active one; on the right, brand pills over the collection list.",
+      "risk": "The rail is the first thing you notice, so materials can read as more important than collections, and the right column is narrow on small phones.",
+      "html": ".impeccable/mocks/decision/dealt-rail.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/dealt-rail.png"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": true },
+  "steer": true
+}

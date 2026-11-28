@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:390px;height:844px;overflow:hidden;background:#F5F1E4;color:#2C2E2A;font:600 15px Archivo,-apple-system,system-ui,sans-serif;position:relative}
+.status{height:47px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-size:16px}
+h1{font-size:44px;line-height:.95;letter-spacing:-2.4px;text-transform:uppercase;padding:6px 16px 0}
+.quote{position:absolute;right:16px;top:60px;background:#F5E211;border-radius:22px;padding:10px 14px;font-size:13px}
+.caps{display:flex;gap:6px;padding:14px 16px;flex-wrap:nowrap}
+.cap{height:36px;border-radius:18px;border:2px solid #2C2E2A;padding:0 6px 0 12px;display:flex;align-items:center;gap:8px;font-size:13px}
+.cap i{width:22px;height:22px;border-radius:50%;background:#2C2E2A}
+.cap.on{background:#8ED462;border-color:#8ED462}
+.lobe{position:absolute;left:-30px;right:-40px;top:200px;height:520px;background:#8ED462;border-radius:46% 54% 40% 60% / 30% 36% 64% 70%}
+.lobe h2{position:absolute;left:46px;top:30px;font-size:30px;letter-spacing:-1.4px;text-transform:uppercase}
+.items{position:absolute;left:46px;right:56px;top:84px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.it{background:#F5F1E4;border-radius:22px;padding:8px}
+.it .ph{height:110px;border-radius:16px}
+.it p{font-size:14px;margin-top:6px;padding-left:4px}
+.it small{display:block;color:#FF705D;font-size:11px;padding-left:4px}
+.tabs{position:absolute;left:12px;right:12px;bottom:20px;height:58px;border-radius:29px;border:2px solid #2C2E2A;background:#F5F1E4;display:flex;justify-content:space-around;align-items:center}
+.tabs i{width:28px;height:28px;border-radius:50%;background:#C9C3B4}.tabs .on{background:#8ED462}
+</style></head><body>
+<div class="status"><span>9:41</span><span>●●● ▮</span></div>
+<h1>Products<br>Guide</h1>
+<span class="quote">Quote list · 2</span>
+<div class="caps"><span class="cap on">Tile<i></i></span><span class="cap">Mosaic<i></i></span><span class="cap">Stone<i></i></span><span class="cap">Wood<i></i></span></div>
+<div class="lobe">
+  <h2>Tile · 3</h2>
+  <div class="items">
+    <div class="it"><div class="ph" style="background:#7E928C"></div><p>Linen Porcelain</p><small>Daltile</small></div>
+    <div class="it"><div class="ph" style="background:#8A8C8C"></div><p>Slate Field</p><small>Daltile</small></div>
+    <div class="it"><div class="ph" style="background:#EDEDEA"></div><p>Gloss Subway</p><small>Daltile</small></div>
+  </div>
+</div>
+<div class="tabs"><i></i><i class="on"></i><i></i><i></i></div>
+</body></html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:390px;height:844px;overflow:hidden;background:#fff;color:#000;font:12px/1.35 "JetBrains Mono",monospace;position:relative}
+.status{height:47px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font:600 16px -apple-system,system-ui}
+.head{display:flex;align-items:flex-end;justify-content:space-between;padding:4px 16px 0}
+h1{font:700 30px/1 "JetBrains Mono",monospace;letter-spacing:-1px;text-transform:uppercase}
+.bars{height:30px;width:120px;background:repeating-linear-gradient(90deg,#000 0 1px,#fff 1px 3px,#000 3px 5px,#fff 5px 6px,#000 6px 7px,#fff 7px 10px)}
+.search{margin:12px 16px 0;height:38px;border:1px solid #000;display:flex;align-items:center;padding:0 10px}
+.seg{display:flex;margin:12px 16px;border:1px solid #000}
+.seg span{flex:1;text-align:center;padding:8px 0;border-right:1px solid #000;font-weight:700;text-transform:uppercase}
+.seg span:last-child{border:0}.seg .on{background:#000;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 16px}
+.card{border:1px solid #000;padding:8px}
+.card.neg{background:#000;color:#fff}
+.ph{height:118px}
+.strip{height:18px;margin-top:8px;background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 4px,currentColor 4px 6px,transparent 6px 7px,currentColor 7px 8px,transparent 8px 12px)}
+.code{font-weight:700;margin-top:6px}
+.row{display:flex;justify-content:space-between}
+.faint{opacity:.35}
+.bar{position:absolute;left:0;right:0;bottom:83px;height:56px;border-top:1px solid #000;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:#fff}
+.bar span{background:#000;color:#fff;padding:10px 14px;font-weight:700;text-transform:uppercase}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:83px;border-top:1px solid #000;display:flex;justify-content:space-around;padding-top:10px;text-transform:uppercase;font-size:10px;background:#fff}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:6px}
+.tabs i{width:22px;height:22px;border:1px solid #000}.tabs .on i{background:#000}
+</style></head><body>
+<div class="status"><span>9:41</span><span>●●● ▮</span></div>
+<div class="head"><h1>Products</h1><div class="bars"></div></div>
+<div class="search">SEARCH NAME · CODE · FORMAT</div>
+<div class="seg"><span class="on">All</span><span>Tile</span><span>Mosaic</span><span>Stone</span><span>Wood</span></div>
+<div class="grid">
+  <div class="card neg"><div class="ph" style="background:linear-gradient(#ECECE9 52%,#C9B49B 0)"></div><div class="strip"></div><p class="code">SOHO.CAL.0201</p><div class="row"><span>2×2 3×6</span><span>POL</span></div></div>
+  <div class="card faint"><div class="ph" style="background:#BFB8AE"></div><div class="strip"></div><p class="code">SOHO.KIL.0406</p><div class="row"><span>4×4 2×6</span><span>GLS</span></div></div>
+  <div class="card faint"><div class="ph" style="background:#7E928C"></div><div class="strip"></div><p class="code">DALT.LIN.1224</p><div class="row"><span>12×24</span><span>MAT</span></div></div>
+  <div class="card faint"><div class="ph" style="background:#A57E5B"></div><div class="strip"></div><p class="code">MOHK.HAR.0700</p><div class="row"><span>7″ PLK</span><span>MAT</span></div></div>
+</div>
+<div class="bar"><b>SELECTED 01 / 09</b><span>Request quote</span></div>
+<div class="tabs"><div><i></i>Home</div><div class="on"><i></i>Products</div><div><i></i>Spaces</div><div><i></i>Orders</div></div>
+</body></html>

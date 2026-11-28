@@ -1,0 +1,52 @@
+{
+  "title": "Products page: choose the layout",
+  "question": "A fresh hand of three layouts, all within the 512 look (black header, wide-spaced wordmark, gold for selection, light content area). Lock one, steer it, or re-roll.",
+  "options": [
+    {
+      "id": "r1-index",
+      "kind": "assigned",
+      "label": "Numbered Catalog Index",
+      "kicker": "THE ROLL",
+      "lineage": "A trade catalog's numbered collection index",
+      "thesis": "Collections are numbered entries (No. 01, 02...) with a swatch and a spec line, so the page reads like a printed trade catalog that you can scan quickly.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["large tabular numerals", "swatch tabs", "hairline rules"],
+      "viewport": "Black 512 header, a 'Collections' title with a count, material filter chips, then numbered rows: large numeral, swatch, name, brand, and spec.",
+      "risk": "The numerals carry the character; set too small, it becomes an ordinary list.",
+      "html": ".impeccable/mocks/decision/r1-index.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r1-index.png"
+    },
+    {
+      "id": "r1-tonal",
+      "kind": "dealt",
+      "label": "Tonal Spectrum",
+      "lineage": "A designer's color story, sorted by tone",
+      "thesis": "A strip of color families (whites, greige, warm wood, green, charcoal) filters the collections, so designers start from the palette they're building.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["tonal strip", "collection cards"],
+      "viewport": "Black 512 header, a full-width strip of tone segments with the active one marked in gold, material chips below it, then collection cards in that tone.",
+      "risk": "Flippers and landlords may think in materials and budget rather than tone; color data has to exist for every collection.",
+      "html": ".impeccable/mocks/decision/r1-tonal.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r1-tonal.png"
+    },
+    {
+      "id": "r1-search",
+      "kind": "dealt",
+      "label": "Search-First Desk",
+      "lineage": "A procurement desk where you name what you need",
+      "thesis": "A large search field leads the page, with suggested searches for collections, materials, and brands underneath, and a compact collection list below for browsing.",
+      "palette": ["#111111", "#F5F5F3", "#E8C547", "#51514F"],
+      "materials": ["oversized search field", "suggestion chips", "compact rows"],
+      "viewport": "Black 512 header with the search field built into it, three rows of suggested searches, then compact collection rows.",
+      "risk": "It's fastest for buyers who know what they want, but browsing feels secondary.",
+      "html": ".impeccable/mocks/decision/r1-search.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r1-search.png"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": true },
+  "steer": true
+}

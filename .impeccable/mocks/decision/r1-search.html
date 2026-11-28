@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; background: #F5F5F3; color: #111; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 22px; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .ask { font-size: 26px; font-weight: 600; letter-spacing: -0.4px; margin-top: 22px; }
+  .field { margin-top: 14px; height: 54px; border-radius: 12px; background: #fff; color: #6B6B67; display: flex; align-items: center; padding: 0 16px; font-size: 16px; gap: 10px; }
+  .field b { color: #111; font-weight: 400; }
+  .sug { padding: 18px 20px 0; }
+  .lab { font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #51514F; margin-bottom: 9px; }
+  .wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .chip { height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid #CFCFCA; background: #fff; font-size: 14px; display: flex; align-items: center; gap: 7px; }
+  .chip i { width: 14px; height: 14px; border-radius: 4px; }
+  .sec { display: flex; justify-content: space-between; margin: 6px 20px 0; padding-bottom: 10px; border-bottom: 1px solid #111; }
+  .sec h2 { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+  .sec span { font-size: 13px; color: #51514F; }
+  .row { display: flex; align-items: center; height: 70px; margin: 0 20px; border-bottom: 1px solid #DADAD6; gap: 12px; }
+  .sw { width: 46px; height: 46px; border-radius: 6px; }
+  .txt { flex: 1; }
+  .spec { font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #51514F; }
+  .name { font-size: 16px; font-weight: 600; margin-top: 2px; }
+  .marble { background: linear-gradient(115deg, #EEECE7 0%, #F4F2EE 38%, #BDB8AE 40%, #F1EFEA 43%, #E9E6E0 70%, #C9C4BA 72%, #EFEDE8 75%); }
+  .zellige { background: repeating-linear-gradient(90deg, #4E6B5C 0 11px, #5A7868 11px 12px); }
+  .porc { background: linear-gradient(180deg, #D8D4CC, #CBC6BC); }
+  .oak { background: repeating-linear-gradient(0deg, #B88A5A 0 8px, #A97B4C 8px 9px); }
+</style>
+</head>
+<body>
+  <div class="hdr">
+    <div class="top"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+    <div class="ask">What are you sourcing?</div>
+    <div class="field">⌕ <b>zellige 4×4 green</b></div>
+  </div>
+  <div class="sug">
+    <div class="lab">Collections</div>
+    <div class="wrap"><div class="chip"><i class="marble"></i>Calacatta Line</div><div class="chip"><i class="zellige"></i>Kiln Zellige</div><div class="chip"><i class="oak"></i>Harbor Oak</div></div>
+    <div class="lab">Materials</div>
+    <div class="wrap"><div class="chip">Porcelain</div><div class="chip">Mosaic</div><div class="chip">Natural stone</div><div class="chip">LVP</div></div>
+    <div class="lab">Brands</div>
+    <div class="wrap"><div class="chip">SOHO Studio</div><div class="chip">Daltile</div><div class="chip">Mohawk</div></div>
+  </div>
+  <div class="sec"><h2>Browse collections</h2><span>24</span></div>
+  <div class="row"><div class="sw marble"></div><div class="txt"><div class="spec">SOHO Studio · Marble</div><div class="name">Calacatta Line</div></div></div>
+  <div class="row"><div class="sw zellige"></div><div class="txt"><div class="spec">SOHO Studio · Ceramic</div><div class="name">Kiln Zellige</div></div></div>
+  <div class="row"><div class="sw porc"></div><div class="txt"><div class="spec">Daltile · Porcelain</div><div class="name">Linen Porcelain</div></div></div>
+</body>
+</html>

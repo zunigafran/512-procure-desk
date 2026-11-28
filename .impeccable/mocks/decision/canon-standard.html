@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#fff;color:#1A1A1A;font:14px/1.4 system-ui,-apple-system,sans-serif}
+.top{height:64px;border-bottom:1px solid #E6E6E6;display:flex;align-items:center;gap:32px;padding:0 40px}
+.mark{font-weight:700;font-size:22px;letter-spacing:4px}
+.search{flex:1;max-width:520px;height:40px;border:1px solid #DDD;border-radius:6px;display:flex;align-items:center;padding:0 14px;color:#888}
+.nav{display:flex;gap:24px}
+.quote{margin-left:auto;height:40px;padding:0 18px;border-radius:6px;background:#2F5D8C;color:#fff;font-weight:600;display:flex;align-items:center}
+.wrap{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:28px 40px}
+.f h4{font-size:13px;font-weight:600;margin:16px 0 8px}
+.f label{display:flex;gap:8px;align-items:center;padding:4px 0}.f i{width:16px;height:16px;border:1px solid #BBB;border-radius:3px}.f i.on{background:#2F5D8C;border-color:#2F5D8C}
+.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}.head h1{font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card .img{height:240px;border-radius:6px;background-size:cover;background-position:center}
+.card b{display:block;margin-top:10px;font-size:16px}.card span{color:#666}
+.cmp{display:flex;gap:8px;align-items:center;margin-top:8px;color:#444}.cmp i{width:16px;height:16px;border:1px solid #BBB;border-radius:3px}.cmp i.on{background:#2F5D8C;border-color:#2F5D8C}
+.drawer{position:absolute;left:0;right:0;bottom:0;height:88px;background:#fff;border-top:1px solid #DDD;box-shadow:0 -4px 16px rgba(0,0,0,.06);display:flex;align-items:center;gap:16px;padding:0 40px}
+.drawer .sw{width:56px;height:56px;border-radius:4px;background-size:cover}
+.drawer .go{margin-left:auto;height:44px;padding:0 22px;border-radius:6px;background:#2F5D8C;color:#fff;font-weight:600;display:flex;align-items:center}
+</style></head><body>
+<div class="top"><div class="mark">512</div><div class="search">Search products</div><div class="nav"><span>Catalog</span><span>Spaces</span><span>Quotes</span></div><div class="quote">Quote list (3)</div></div>
+<div class="wrap">
+<aside class="f"><h4>Material</h4><label><i></i>Tile</label><label><i class="on"></i>Stone</label><label><i></i>Mosaic</label><label><i></i>Hardwood</label><h4>Use</h4><label><i class="on"></i>Floor</label><label><i></i>Wall</label><h4>House</h4><label><i></i>SOHO Studio</label><label><i></i>Daltile</label><label><i></i>Mohawk</label><h4>Finish</h4><label><i></i>Matte</label><label><i></i>Honed</label></aside>
+<main>
+<div class="head"><h1>All collections</h1><span>9 results · Example catalog</span></div>
+<div class="grid">
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=500&q=60)"></div><b>Slate Field</b><span>Daltile · Porcelain · 12×24</span><div class="cmp"><i class="on"></i>Compare</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=500&q=60)"></div><b>Linen Porcelain</b><span>Daltile · Porcelain · 24×24</span><div class="cmp"><i class="on"></i>Compare</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1763485956343-61b0163a3e7e?auto=format&fit=crop&w=500&q=60)"></div><b>Travertine Edit</b><span>SOHO Studio · Stone · 18×18</span><div class="cmp"><i></i>Compare</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=500&q=60)"></div><b>Gloss Subway</b><span>Daltile · Ceramic · 3×6</span><div class="cmp"><i></i>Compare</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=500&q=60)"></div><b>Calacatta Line</b><span>SOHO Studio · Mosaic · Hex</span><div class="cmp"><i></i>Compare</div></div>
+<div class="card"><div class="img" style="background-image:url(https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=500&q=60)"></div><b>Harbor Oak</b><span>Mohawk · Hardwood · 7″</span><div class="cmp"><i></i>Compare</div></div>
+</div></main></div>
+<div class="drawer"><b>Compare (2)</b><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=100&h=100&q=60)"></div><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=100&h=100&q=60)"></div><div class="go">Compare now</div></div>
+</body></html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; background: #F4F3EF; color: #111; }
+  .serif { font-family: "Gilda Display", Georgia, serif; font-weight: 400; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .mast { padding: 18px 16px 0; font-size: 74px; line-height: 0.95; letter-spacing: -2px; }
+  .dek { display: flex; justify-content: space-between; align-items: flex-end; padding: 10px 20px 18px; border-bottom: 1px solid #111; margin: 0 20px; padding-left: 0; padding-right: 0; }
+  .dek p { font-size: 15px; line-height: 1.4; color: #3E3E3B; max-width: 230px; }
+  .dek span { font-size: 13px; color: #51514F; }
+  .strip { display: flex; gap: 12px; padding: 18px 0 0 20px; }
+  .card { width: 268px; height: 336px; flex-shrink: 0; border-radius: 4px; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; color: #fff; overflow: hidden; }
+  .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); }
+  .card > * { position: relative; z-index: 1; }
+  .card .name { font-size: 38px; line-height: 1; }
+  .card .spec { font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; margin-top: 10px; }
+  .kitchen { background: linear-gradient(180deg, #E9E6E0 0 48%, #CFCAC0 48% 52%, #EFEDE8 52% 64%, #2B2B29 64%); }
+  .bath { background: linear-gradient(90deg, #4E6B5C 0 58%, #E7E3DB 58%); }
+  .mats { padding: 22px 20px 0; }
+  .mats-l { font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; color: #51514F; margin-bottom: 8px; }
+  .words { font-size: 26px; line-height: 1.3; }
+  .words sup { font-family: -apple-system, system-ui, sans-serif; font-size: 11px; color: #51514F; margin: 0 6px 0 2px; }
+  .words .on { border-bottom: 2px solid #E8C547; }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="mast serif">Collections</div>
+  <div class="dek"><p>SOHO Studio, Daltile and Mohawk, sourced through 512.</p><span>24</span></div>
+  <div class="strip">
+    <div class="card kitchen"><div class="name serif">Calacatta Line</div><div class="spec">SOHO Studio · Marble mosaic</div></div>
+    <div class="card bath"><div class="name serif">Kiln Zellige</div><div class="spec">SOHO Studio · Ceramic</div></div>
+  </div>
+  <div class="mats">
+    <div class="mats-l">By material</div>
+    <div class="words serif"><span class="on">Tile</span><sup>9</sup> Mosaic<sup>6</sup> Stone<sup>4</sup> Hardwood<sup>3</sup></div>
+  </div>
+</body>
+</html>

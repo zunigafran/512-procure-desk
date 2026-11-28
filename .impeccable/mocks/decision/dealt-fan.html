@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; background: #F5F5F3; color: #111; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .intro { padding: 22px 20px 0; display: flex; justify-content: space-between; align-items: flex-end; }
+  .kick { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #51514F; }
+  h1 { font-size: 30px; font-weight: 600; letter-spacing: -0.5px; margin-top: 6px; }
+  .srch { width: 44px; height: 44px; border-radius: 22px; border: 1px solid #DADAD6; background: #fff; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+  .mats { display: flex; gap: 14px; padding: 18px 20px 4px; }
+  .mat { width: 58px; text-align: center; font-size: 11px; color: #51514F; }
+  .mat i { display: block; width: 58px; height: 58px; border-radius: 10px; margin-bottom: 6px; border: 2px solid transparent; }
+  .mat.on i { border-color: #E8C547; box-shadow: inset 0 0 0 2px #fff; }
+  .mat.on { color: #111; font-weight: 600; }
+  .sec { display: flex; justify-content: space-between; align-items: baseline; padding: 20px 20px 10px; border-bottom: 1px solid #DEDEDA; margin: 0 20px; padding-left: 0; padding-right: 0; }
+  .sec h2 { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
+  .sec span { font-size: 13px; color: #51514F; }
+  .strip { display: flex; height: 92px; margin: 0 20px; border-bottom: 1px solid #DEDEDA; align-items: center; }
+  .cut { width: 128px; height: 72px; border-radius: 4px; flex-shrink: 0; }
+  .txt { flex: 1; padding-left: 14px; }
+  .spec { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: #51514F; }
+  .name { font-size: 17px; font-weight: 600; margin-top: 3px; }
+  .sizes { font-size: 12px; color: #6B6B67; margin-top: 3px; }
+  .chev { font-size: 18px; color: #8A8A86; }
+  .marble { background: linear-gradient(115deg, #EEECE7 0%, #F4F2EE 38%, #BDB8AE 40%, #F1EFEA 43%, #E9E6E0 70%, #C9C4BA 72%, #EFEDE8 75%); }
+  .zellige { background: repeating-linear-gradient(90deg, #4E6B5C 0 22px, #5A7868 22px 23px, #47604F 23px 45px, #53705F 45px 46px); }
+  .porc { background: linear-gradient(180deg, #D8D4CC, #CBC6BC); }
+  .oak { background: repeating-linear-gradient(0deg, #B88A5A 0 16px, #A97B4C 16px 17px, #C29464 17px 33px, #A57749 33px 34px); }
+  .slate { background: linear-gradient(160deg, #6E6E6A, #5C5C58); }
+  .loop { background: repeating-linear-gradient(45deg, #A89F92 0 3px, #B3AA9D 3px 6px); }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="intro">
+    <div><div class="kick">SOHO Studio · Daltile · Mohawk</div><h1>Products</h1></div>
+    <div class="srch">⌕</div>
+  </div>
+  <div class="mats">
+    <div class="mat on"><i class="porc"></i>All</div>
+    <div class="mat"><i class="zellige"></i>Mosaic</div>
+    <div class="mat"><i class="marble"></i>Stone</div>
+    <div class="mat"><i class="oak"></i>Hardwood</div>
+    <div class="mat"><i class="loop"></i>Carpet</div>
+  </div>
+  <div class="sec"><h2>Collections</h2><span>24</span></div>
+  <div class="strip"><div class="cut marble"></div><div class="txt"><div class="spec">SOHO Studio · Marble</div><div class="name">Calacatta Line</div><div class="sizes">2×2 · 3×6 · Hex · 6 finishes</div></div><div class="chev">›</div></div>
+  <div class="strip"><div class="cut zellige"></div><div class="txt"><div class="spec">SOHO Studio · Ceramic</div><div class="name">Kiln Zellige</div><div class="sizes">4×4 · 2×6 · 9 colors</div></div><div class="chev">›</div></div>
+  <div class="strip"><div class="cut porc"></div><div class="txt"><div class="spec">Daltile · Porcelain</div><div class="name">Linen Porcelain</div><div class="sizes">12×24 · 24×24 · 5 colors</div></div><div class="chev">›</div></div>
+  <div class="strip"><div class="cut oak"></div><div class="txt"><div class="spec">Mohawk · Hardwood</div><div class="name">Harbor Oak</div><div class="sizes">7″ plank · 4 stains</div></div><div class="chev">›</div></div>
+  <div class="strip"><div class="cut slate"></div><div class="txt"><div class="spec">Daltile · Porcelain</div><div class="name">Slate Field</div><div class="sizes">12×24 · 3 colors</div></div><div class="chev">›</div></div>
+  <div class="strip"><div class="cut loop"></div><div class="txt"><div class="spec">Mohawk · Carpet</div><div class="name">Greige Loop</div><div class="sizes">12′ roll · 6 colors</div></div><div class="chev">›</div></div>
+</body>
+</html>

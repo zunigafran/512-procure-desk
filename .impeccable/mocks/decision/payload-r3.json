@@ -1,0 +1,52 @@
+{
+  "title": "Products page: editorial, after Neolith",
+  "question": "An editorial hand after Neolith: oversized serif names, photos of finished rooms, asymmetric layout. It stays light rather than charcoal, since you said dark and moody would feel wrong; say so in the steer box if Neolith's charcoal is what you want.",
+  "options": [
+    {
+      "id": "r3-masthead",
+      "kind": "assigned",
+      "label": "Masthead",
+      "kicker": "THE ROLL",
+      "lineage": "A design magazine's masthead and opening run",
+      "thesis": "A full-width serif 'Collections' masthead opens the page, followed by a strip of tall room-photo cards with serif names; materials follow as a line of serif words.",
+      "palette": ["#111111", "#F4F3EF", "#E8C547", "#51514F"],
+      "materials": ["full-width serif masthead", "4:5 room photography", "serif word list"],
+      "viewport": "Black 512 header; 'Collections' set edge to edge in serif; a horizontal strip of tall photo cards with names over them, the next card peeking in at the edge.",
+      "risk": "The horizontal strip shows only about 1.3 collections at a time; scanning relies on the materials list below.",
+      "html": ".impeccable/mocks/decision/r3-masthead.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r3-masthead.png"
+    },
+    {
+      "id": "r3-stagger",
+      "kind": "dealt",
+      "label": "Staggered Plates",
+      "lineage": "An architecture annual's staggered plate pages",
+      "thesis": "A two-column grid of tall room photos with the right column dropped half a card, serif names set over each photo, and spec lines in small caps below.",
+      "palette": ["#111111", "#F4F3EF", "#E8C547", "#51514F"],
+      "materials": ["offset two-column plates", "serif names over photos", "tracked spec lines"],
+      "viewport": "Black 512 header, a serif 'Collections' title with a count, material chips, then staggered photo cards, about four visible at once.",
+      "risk": "The offset makes rows uneven, so collections are compared down the columns rather than straight across.",
+      "html": ".impeccable/mocks/decision/r3-stagger.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r3-stagger.png"
+    },
+    {
+      "id": "r3-cover",
+      "kind": "dealt",
+      "label": "Cover and Contents",
+      "lineage": "A magazine cover and its contents page",
+      "thesis": "One featured collection fills the top of the screen like a cover, its serif name overlapping the photo's edge, with a contents list of every collection below.",
+      "palette": ["#111111", "#F4F3EF", "#E8C547", "#51514F"],
+      "materials": ["cover photo with a name breaking its edge", "serif contents rows"],
+      "viewport": "Black 512 header, a large room photo with the collection name crossing its bottom edge, then the start of the contents list.",
+      "risk": "The cover is high-impact but shows only one collection; whoever picks the featured collection shapes first impressions.",
+      "html": ".impeccable/mocks/decision/r3-cover.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/r3-cover.png"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": true },
+  "steer": true
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; background: #F5F5F3; color: #111; display: flex; flex-direction: column; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .title { padding: 18px 20px 14px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2E2DE; }
+  h1 { font-size: 26px; font-weight: 600; letter-spacing: -0.4px; }
+  .srch { width: 40px; height: 40px; border-radius: 20px; border: 1px solid #DADAD6; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .body { flex: 1; display: flex; }
+  .rail { width: 82px; background: #fff; border-right: 1px solid #E2E2DE; padding-top: 8px; }
+  .r { position: relative; padding: 10px 0; text-align: center; font-size: 10.5px; color: #51514F; }
+  .r i { display: block; width: 44px; height: 44px; border-radius: 8px; margin: 0 auto 5px; }
+  .r.on { color: #111; font-weight: 600; background: #F5F5F3; }
+  .r.on::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; background: #E8C547; }
+  .main { flex: 1; padding: 14px 14px 0; }
+  .pills { display: flex; gap: 6px; }
+  .pill { height: 30px; padding: 0 11px; border-radius: 15px; border: 1px solid #DADAD6; background: #fff; font-size: 12px; display: flex; align-items: center; }
+  .pill.on { background: #111; color: #fff; border-color: #111; }
+  .count { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: #51514F; margin: 16px 0 10px; }
+  .card { background: #fff; border: 1px solid #E6E6E2; border-radius: 10px; overflow: hidden; margin-bottom: 12px; }
+  .img { height: 104px; }
+  .meta { padding: 9px 11px 11px; }
+  .spec { font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase; color: #51514F; }
+  .name { font-size: 15px; font-weight: 600; margin-top: 3px; }
+  .sizes { font-size: 11.5px; color: #6B6B67; margin-top: 2px; }
+  .marble { background: linear-gradient(115deg, #EEECE7 0%, #F4F2EE 38%, #BDB8AE 40%, #F1EFEA 43%, #E9E6E0 70%, #C9C4BA 72%, #EFEDE8 75%); }
+  .zellige { background: repeating-linear-gradient(90deg, #4E6B5C 0 14px, #5A7868 14px 15px, #47604F 15px 29px, #53705F 29px 30px); }
+  .porc { background: linear-gradient(180deg, #D8D4CC, #CBC6BC); }
+  .oak { background: repeating-linear-gradient(0deg, #B88A5A 0 10px, #A97B4C 10px 11px, #C29464 11px 21px); }
+  .slate { background: linear-gradient(160deg, #6E6E6A, #5C5C58); }
+  .loop { background: repeating-linear-gradient(45deg, #A89F92 0 3px, #B3AA9D 3px 6px); }
+  .lvp { background: repeating-linear-gradient(0deg, #8C7B66 0 9px, #7F6F5B 9px 10px); }
+  .quartz { background: radial-gradient(circle at 30% 40%, #F2F1EE 0 2px, transparent 3px) 0 0/9px 9px, #E4E2DD; }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="title"><h1>Products</h1><div class="srch">⌕</div></div>
+  <div class="body">
+    <div class="rail">
+      <div class="r"><i class="porc"></i>Tile</div>
+      <div class="r on"><i class="zellige"></i>Mosaic</div>
+      <div class="r"><i class="marble"></i>Stone</div>
+      <div class="r"><i class="quartz"></i>Counters</div>
+      <div class="r"><i class="oak"></i>Hardwood</div>
+      <div class="r"><i class="lvp"></i>Vinyl</div>
+      <div class="r"><i class="slate"></i>Laminate</div>
+      <div class="r"><i class="loop"></i>Carpet</div>
+    </div>
+    <div class="main">
+      <div class="pills"><div class="pill on">All</div><div class="pill">SOHO</div><div class="pill">Daltile</div><div class="pill">Mohawk</div></div>
+      <div class="count">Mosaic · 9 collections</div>
+      <div class="card"><div class="img zellige"></div><div class="meta"><div class="spec">SOHO Studio · Ceramic</div><div class="name">Kiln Zellige</div><div class="sizes">4×4 · 2×6 · 9 colors</div></div></div>
+      <div class="card"><div class="img marble"></div><div class="meta"><div class="spec">SOHO Studio · Marble</div><div class="name">Calacatta Line</div><div class="sizes">2×2 · 3×6 · Hex</div></div></div>
+      <div class="card"><div class="img slate"></div><div class="meta"><div class="spec">Daltile · Glass</div><div class="name">Shadow Glass</div><div class="sizes">1×4 · 3 colors</div></div></div>
+    </div>
+  </div>
+</body>
+</html>

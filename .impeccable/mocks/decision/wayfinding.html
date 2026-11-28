@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#EDEDED;color:#111;font:15px/1.4 "Hanken Grotesk",system-ui,sans-serif}
+.top{height:56px;background:#111;color:#fff;display:flex;align-items:center;gap:32px;padding:0 32px}
+.mark{font-weight:700;font-size:22px;letter-spacing:5px}
+.search{flex:1;max-width:520px;height:36px;border-radius:4px;background:#2A2A2A;display:flex;align-items:center;padding:0 14px;color:#9A9A9A}
+.quote{margin-left:auto;height:36px;padding:0 16px;border-radius:4px;background:#FFD200;color:#111;font-weight:600;display:flex;align-items:center}
+.band{background:#FFD200;display:flex;align-items:center;gap:0;padding:0 32px;height:96px;border-bottom:2px solid #111}
+.q{width:200px;font-weight:600;font-size:15px}
+.choice{display:flex;align-items:center;gap:14px;padding:0 28px;height:100%;border-left:2px solid rgba(17,17,17,.15);font-size:26px;font-weight:600}
+.choice .n{font-size:15px;font-weight:500}
+.choice.on{background:#111;color:#FFD200}
+.pic{width:40px;height:40px;background:#111;color:#fff;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:18px}
+.choice.on .pic{background:#FFD200;color:#111}
+.band2{background:#FFE566;height:72px;display:flex;align-items:center;padding:0 32px;border-bottom:1px solid #111}
+.band2 .choice{font-size:20px}
+.res{padding:24px 32px;display:grid;grid-template-columns:1fr 340px;gap:24px}
+.big{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}.big h1{font-size:56px;line-height:1;font-weight:700}.big span{font-size:18px}
+.table{background:#fff;border-radius:4px}
+.row{display:grid;grid-template-columns:52px 1.4fr 1fr 1fr 1.2fr 120px;gap:14px;align-items:center;padding:10px 16px;border-bottom:1px solid #E2E2E2}
+.row.h{font-size:12px;font-weight:600;color:#555;text-transform:uppercase;letter-spacing:1px}
+.sw{width:40px;height:40px;border-radius:3px;background-size:cover}
+.btn{height:32px;border:1.5px solid #111;border-radius:4px;display:flex;align-items:center;justify-content:center;font-weight:600}
+.tray{background:#111;color:#fff;border-radius:4px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.tray h3{color:#FFD200;font-size:20px}
+.ti{display:flex;gap:12px;align-items:center}.ti .sw{width:52px;height:52px}
+.ex{position:absolute;right:32px;top:66px;font-size:11px;font-weight:600;letter-spacing:1px}
+</style></head><body>
+<div class="top"><div class="mark">512</div><div class="search">Search collections</div><div class="quote">Quote list · 2</div></div>
+<div class="band"><div class="q">Where is it going?</div><div class="choice on"><div class="pic">▭</div>Floor <span class="n">6 collections →</span></div><div class="choice"><div class="pic">▯</div>Wall <span class="n">6</span></div><div class="choice"><div class="pic">⧉</div>Both <span class="n">4</span></div></div>
+<div class="band2"><div class="q">What material?</div><div class="choice">Tile <span class="n">3</span></div><div class="choice">Stone <span class="n">1</span></div><div class="choice">Hardwood <span class="n">1</span></div><div class="choice">Vinyl <span class="n">1</span></div><div class="choice">Carpet <span class="n">1</span></div></div>
+<div class="ex">EXAMPLE CATALOG</div>
+<div class="res"><div>
+<div class="big"><h1>6</h1><span>floor collections ahead</span></div>
+<div class="table">
+<div class="row h"><span></span><span>Collection</span><span>House</span><span>Material</span><span>Sizes</span><span></span></div>
+<div class="row"><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=80&h=80&q=60)"></div><b>Slate Field</b><span>Daltile</span><span>Porcelain</span><span>12×24 · 24×48</span><div class="btn">Compare</div></div>
+<div class="row"><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=80&h=80&q=60)"></div><b>Harbor Oak</b><span>Mohawk</span><span>Hardwood</span><span>7″ plank</span><div class="btn">Compare</div></div>
+<div class="row"><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1763485956343-61b0163a3e7e?auto=format&fit=crop&w=80&h=80&q=60)"></div><b>Travertine Edit</b><span>SOHO Studio</span><span>Stone</span><span>18×18 · 3×12</span><div class="btn">Compare</div></div>
+<div class="row"><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=80&h=80&q=60)"></div><b>Cedar Plank</b><span>Mohawk</span><span>Vinyl</span><span>9×60</span><div class="btn">Compare</div></div>
+</div></div>
+<div class="tray"><h3>Comparing 2</h3>
+<div class="ti"><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=100&h=100&q=60)"></div><div><b>Linen Porcelain</b><br>Daltile · 24×24</div></div>
+<div class="ti"><div class="sw" style="background-image:url(https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=100&h=100&q=60)"></div><div><b>Greige Loop</b><br>Mohawk · 12′ roll</div></div>
+<div class="btn" style="border-color:#FFD200;color:#FFD200">Open comparison</div></div>
+</div>
+</body></html>

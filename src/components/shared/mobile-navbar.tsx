@@ -1,4 +1,5 @@
 import { LinearGradient } from "expo-linear-gradient";
+import { useRouter, type Href } from "expo-router";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Pressable,
@@ -16,19 +17,23 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Button } from "./ui/button";
-import { Carousel, CarouselContent, CarouselSlide } from "./ui/carousel";
-import { Collapsible, CollapsibleTrigger } from "./ui/collapsible";
-import { Separator } from "./ui/separator";
-import { Text } from "./ui/text";
+import { Button } from "../ui/button";
+import { Carousel, CarouselContent, CarouselSlide } from "../ui/carousel";
+import { Collapsible, CollapsibleTrigger } from "../ui/collapsible";
+import { Separator } from "../ui/separator";
+import { Text } from "../ui/text";
 
-const LINKS = [
-  "Products",
-  "Spaces",
-  "Projects",
-  "Virtual Showroom",
-  "Contact",
-] as const;
+type NavItem = { label: string; href?: Href };
+
+const LINKS: NavItem[] = [
+  { label: "Products", href: "/1_products" },
+  { label: "Spaces", href: "/2_spaces" },
+  { label: "Projects" },
+  { label: "Virtual Showroom" },
+  { label: "Contact" },
+  { label: "Test", href: "/6_test" },
+  { label: "Test 2", href: "/7_test2" },
+];
 
 const HEADER =
   "absolute inset-x-0 top-0 z-20 border-b border-white/[0.12] text-white backdrop-blur-[10px]";
@@ -99,6 +104,7 @@ export default function MobileNavbar({
   collapsed?: boolean;
   onReveal?: () => void;
 }) {
+  const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
   const [menuShown, setMenuShown] = useState(false);
   const [barHeight, setBarHeight] = useState(0);
@@ -201,10 +207,14 @@ export default function MobileNavbar({
           >
             <CarouselContent
               data={LINKS}
-              keyExtractor={(label) => label}
-              renderItem={({ item, index }) => (
+              keyExtractor={(item) => item.label}
+              renderItem={({ item: { label, href }, index }) => (
                 <CarouselSlide index={index}>
-                  <NavLink label={item} className="shrink-0 py-3" />
+                  <NavLink
+                    label={label}
+                    onPress={href ? () => router.push(href) : undefined}
+                    className="shrink-0 py-3"
+                  />
                 </CarouselSlide>
               )}
             />
@@ -215,11 +225,14 @@ export default function MobileNavbar({
             style={[{ top: barHeight, overflow: "hidden" }, menuStyle]}
           >
             {menuShown
-              ? LINKS.map((label) => (
+              ? LINKS.map(({ label, href }) => (
                   <NavLink
                     key={label}
                     label={label}
-                    onPress={() => setMenuOpen(false)}
+                    onPress={() => {
+                      setMenuOpen(false);
+                      if (href) router.push(href);
+                    }}
                     className="px-5 py-4"
                   />
                 ))

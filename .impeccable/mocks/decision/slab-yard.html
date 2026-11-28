@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#E7E5E0;color:#1D1E20;font:14px/1.4 Barlow,system-ui,sans-serif}
+.top{height:56px;background:#4A5560;color:#FAFAF8;display:flex;align-items:center;gap:32px;padding:0 28px}
+.mark{font:700 24px/1 "Barlow Condensed";letter-spacing:6px}
+.search{flex:1;max-width:520px;height:36px;border-radius:4px;background:#5B6671;display:flex;align-items:center;padding:0 14px;color:#C9CED3}
+.tabs{display:flex;gap:24px;font-weight:500}.tabs b{border-bottom:2px solid #FAFAF8;padding-bottom:4px}
+.quote{margin-left:auto;height:36px;padding:0 16px;border-radius:4px;background:#FF5B1A;color:#1D1E20;font-weight:600;display:flex;align-items:center;gap:8px}
+.wrap{display:grid;grid-template-columns:232px 1fr;height:844px}
+.rail{border-right:1px solid #CFCCC5;padding:20px 20px;display:flex;flex-direction:column;gap:18px}
+.rail h4{font:600 12px/1 "Barlow Condensed";letter-spacing:2px;text-transform:uppercase;color:#4A5560;margin-bottom:8px}
+.opt{display:flex;justify-content:space-between;padding:5px 0;color:#1D1E20}.opt span{color:#6B6E72;font-variant-numeric:tabular-nums}
+.opt.on{font-weight:600}.opt.on:before{content:"";width:8px;height:8px;background:#FF5B1A;border-radius:2px;margin:6px 8px 0 0}
+.opt.on{justify-content:flex-start}.opt.on span{margin-left:auto}
+.main{padding:20px 28px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.rackhead{display:flex;align-items:baseline;gap:16px}
+.rackhead h1{font:600 30px/1 "Barlow Condensed";letter-spacing:.5px}
+.rackhead p{color:#5A5D61}
+.scale{margin-left:auto;display:flex;gap:4px;background:#DAD7D0;border-radius:4px;padding:3px}
+.scale i{font-style:normal;padding:5px 12px;border-radius:3px}.scale i.on{background:#FAFAF8;font-weight:600}
+.rack{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:end;height:300px;border-bottom:3px solid #4A5560;padding-bottom:0}
+.slab{background-size:cover;background-position:center;border-radius:2px 2px 0 0}
+.tags{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-6px}
+.tag{background:#FAFAF8;border-radius:4px;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.tag.rev{background:#1D1E20;color:#FAFAF8}.tag.rev .k{color:#9AA0A6}
+.code{grid-column:1/-1;font:700 15px/1 "Barlow Condensed";letter-spacing:1.5px;color:#FF5B1A;margin-bottom:2px}
+.name{grid-column:1/-1;font:600 22px/1.1 "Barlow Condensed";margin-bottom:6px}
+.k{font:600 11px/1.6 "Barlow Condensed";letter-spacing:1.5px;text-transform:uppercase;color:#6B6E72}
+.v{font-variant-numeric:tabular-nums}.v.diff{box-shadow:inset 0 -2px 0 #FF5B1A}
+.list{background:#FAFAF8;border-radius:4px;overflow:hidden}
+.row{display:grid;grid-template-columns:44px 96px 1.4fr 1fr 1fr 1.2fr 1fr 120px;align-items:center;gap:12px;padding:8px 14px;border-bottom:1px solid #E2E0DA}
+.row.h{font:600 11px/1 "Barlow Condensed";letter-spacing:1.5px;text-transform:uppercase;color:#6B6E72;padding:10px 14px}
+.chip{width:36px;height:36px;border-radius:3px;background-size:cover}
+.lc{font:600 13px/1 "Barlow Condensed";letter-spacing:1px;color:#4A5560}
+.add{height:30px;border:1px solid #1D1E20;border-radius:4px;display:flex;align-items:center;justify-content:center;font-weight:500}
+.add.on{background:#FF5B1A;border-color:#FF5B1A;font-weight:600}
+.ex{position:absolute;right:28px;top:72px;font:600 11px/1 "Barlow Condensed";letter-spacing:1.5px;color:#6B6E72}
+</style></head><body>
+<div class="top"><div class="mark">512</div><div class="search">Search collections, houses, sizes</div><div class="tabs"><b>Catalog</b><span>Spaces</span><span>Quotes</span></div><div class="quote">Quote list · 3</div></div>
+<div class="ex">EXAMPLE CATALOG</div>
+<div class="wrap">
+<aside class="rail">
+<div><h4>Material</h4><div class="opt">All<span>9</span></div><div class="opt on">Tile<span>3</span></div><div class="opt">Mosaic<span>2</span></div><div class="opt">Stone<span>1</span></div><div class="opt">Hardwood<span>1</span></div><div class="opt">Vinyl<span>1</span></div><div class="opt">Carpet<span>1</span></div></div>
+<div><h4>Use</h4><div class="opt">Wall<span>6</span></div><div class="opt on">Floor<span>6</span></div></div>
+<div><h4>House</h4><div class="opt">SOHO Studio<span>3</span></div><div class="opt">Daltile<span>3</span></div><div class="opt">Mohawk<span>3</span></div></div>
+<div><h4>Size</h4><div class="opt">Under 6″<span>3</span></div><div class="opt">6–18″<span>1</span></div><div class="opt">Large format<span>2</span></div></div>
+</aside>
+<main class="main">
+<div class="rackhead"><h1>On the rack</h1><p>3 of 4 · drawn to one scale</p><div class="scale"><i>Photo</i><i class="on">True scale</i><i>Swatch</i></div></div>
+<div class="rack">
+<div class="slab" style="height:300px;background-image:url(https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=600&q=70)"></div>
+<div class="slab" style="height:220px;background-image:url(https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=600&q=70)"></div>
+<div class="slab" style="height:150px;background-image:url(https://images.unsplash.com/photo-1763485956343-61b0163a3e7e?auto=format&fit=crop&w=600&q=70)"></div>
+<div class="slab" style="height:300px;background:repeating-linear-gradient(135deg,#DAD7D0 0 2px,transparent 2px 12px);border:1px dashed #9A9893;display:flex;align-items:center;justify-content:center;color:#5A5D61">Add a fourth collection</div>
+</div>
+<div class="tags">
+<div class="tag rev"><div class="code">DT-SLF-12</div><div class="name">Slate Field</div><div class="k">House</div><div class="v">Daltile</div><div class="k">Size</div><div class="v diff">24×48</div><div class="k">Finish</div><div class="v">Matte</div><div class="k">Use</div><div class="v">Wall & floor</div></div>
+<div class="tag"><div class="code">DT-LIN-24</div><div class="name">Linen Porcelain</div><div class="k">House</div><div class="v">Daltile</div><div class="k">Size</div><div class="v diff">24×24</div><div class="k">Finish</div><div class="v">Matte</div><div class="k">Use</div><div class="v">Wall & floor</div></div>
+<div class="tag"><div class="code">SS-TRV-18</div><div class="name">Travertine Edit</div><div class="k">House</div><div class="v diff">SOHO Studio</div><div class="k">Size</div><div class="v diff">18×18</div><div class="k">Finish</div><div class="v diff">Honed</div><div class="k">Use</div><div class="v">Wall & floor</div></div>
+<div></div>
+</div>
+<div class="list">
+<div class="row h"><span></span><span>Lot</span><span>Collection</span><span>House</span><span>Material</span><span>Sizes</span><span>Finish</span><span></span></div>
+<div class="row"><div class="chip" style="background-image:url(https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=80&h=80&q=60)"></div><span class="lc">DT-SLF-12</span><b>Slate Field</b><span>Daltile</span><span>Porcelain</span><span>12×24 · 24×48</span><span>Matte</span><div class="add on">On rack</div></div>
+<div class="row"><div class="chip" style="background-image:url(https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=80&h=80&q=60)"></div><span class="lc">DT-GSB-36</span><b>Gloss Subway</b><span>Daltile</span><span>Glazed ceramic</span><span>3×6 · 4×12</span><span>Glossy</span><div class="add">Add to rack</div></div>
+</div>
+</main></div>
+</body></html>

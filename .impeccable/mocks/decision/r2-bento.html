@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 390px; height: 844px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Display", system-ui, sans-serif; background: #F5F5F3; color: #111; }
+  .hdr { background: #111; color: #fff; padding: 54px 20px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .mark { font-weight: 700; font-size: 19px; letter-spacing: 8px; }
+  .hdr-r { display: flex; gap: 18px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; }
+  .intro { padding: 22px 20px 16px; display: flex; justify-content: space-between; align-items: baseline; }
+  h1 { font-size: 38px; font-weight: 700; letter-spacing: -1.1px; }
+  .intro span { font-size: 14px; color: #51514F; }
+  .bento { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 150px 150px 132px; gap: 8px; padding: 0 20px; }
+  .b { border-radius: 12px; position: relative; padding: 12px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .big { grid-column: 1 / 3; grid-row: 1 / 3; }
+  .wide { grid-column: 1 / 4; }
+  .spec { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; }
+  .name { font-size: 16px; font-weight: 700; margin-top: 3px; }
+  .big .name { font-size: 30px; letter-spacing: -0.6px; }
+  .big .spec { font-size: 12px; }
+  .light { color: #111; } .dark { color: #fff; }
+  .mats-h { padding: 24px 20px 12px; font-size: 22px; font-weight: 700; letter-spacing: -0.3px; }
+  .mats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 0 20px; }
+  .m { text-align: center; font-size: 12px; }
+  .m i { display: block; height: 64px; border-radius: 10px; margin-bottom: 6px; }
+  .marble { background: linear-gradient(115deg, #EEECE7 0%, #F4F2EE 30%, #B5AFA4 31.5%, #F1EFEA 34%, #E9E6E0 62%, #C2BCB1 63.5%, #EFEDE8 66%); }
+  .zellige { background: repeating-linear-gradient(90deg, #4E6B5C 0 22px, #5E7C6C 22px 24px, #44604F 24px 46px, #587666 46px 48px); }
+  .oak { background: repeating-linear-gradient(0deg, #B88A5A 0 18px, #A47648 18px 19px, #C49666 19px 37px); }
+  .porc { background: linear-gradient(180deg, #D8D4CC, #C8C2B7); }
+  .slate { background: linear-gradient(160deg, #6A6A66, #545450); }
+  .loop { background: repeating-linear-gradient(45deg, #A89F92 0 3px, #B3AA9D 3px 6px); }
+  .lvp { background: repeating-linear-gradient(0deg, #8C7B66 0 9px, #7F6F5B 9px 10px); }
+  .quartz { background: radial-gradient(circle at 30% 40%, #F7F6F3 0 2px, transparent 3px) 0 0/9px 9px, #E4E2DD; }
+</style>
+</head>
+<body>
+  <div class="hdr"><div class="mark">512</div><div class="hdr-r"><span>Quotes</span><span>☰</span></div></div>
+  <div class="intro"><h1>This season</h1><span>All 24</span></div>
+  <div class="bento">
+    <div class="b big marble light"><div class="spec">SOHO Studio · Marble</div><div class="name">Calacatta Line</div></div>
+    <div class="b zellige dark"><div class="spec">SOHO</div><div class="name">Zellige</div></div>
+    <div class="b oak dark"><div class="spec">Mohawk</div><div class="name">Oak</div></div>
+    <div class="b wide slate dark"><div class="spec">Daltile · Porcelain · 12×24</div><div class="name">Slate Field</div></div>
+  </div>
+  <div class="mats-h">Materials</div>
+  <div class="mats">
+    <div class="m"><i class="porc"></i>Tile</div><div class="m"><i class="zellige"></i>Mosaic</div><div class="m"><i class="marble"></i>Stone</div><div class="m"><i class="quartz"></i>Counters</div>
+  </div>
+</body>
+</html>
