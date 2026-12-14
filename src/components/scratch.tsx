@@ -1,6 +1,6 @@
 import { View, type ViewProps } from "react-native";
 
-import { ThemeColor, themeBackgroundClass } from "@/constants/theme";
+import { ThemeColor, themeBackgroundClass } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 
 export type ContainerProps = ViewProps & {
